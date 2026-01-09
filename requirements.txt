@@ -1,6 +1,6 @@
 Flask>=2.3,<4.0
-moviepy>=1.0.3
+moviepy==1.0.3
 imageio>=2.30
 imageio-ffmpeg>=0.4.9
-numpy>=1.23
+numpy>=1.23,<2.0
 gunicorn>=21.2
